@@ -1,0 +1,109 @@
+<header class="header">
+    <div class="container">
+        <div class="header__row">
+
+            <div class="header__logo">
+                <a href="#!" class="logo">
+                    <img src="./../../img/logo/logo.svg" alt="Modimal">
+                </a>
+            </div>
+
+            <nav class="header__nav nav">
+                <ul class="nav__list">
+                    <li><a href="#!" class="active">Collection</a></li>
+                    <li><a href="#!">Modiweek</a></li>
+                    <li><a href="#!">Plus Size</a></li>
+                    <li><a href="#!">Sustainability</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__account header__account--first">
+                <ul class="account">
+                    <li class="account__menu">
+                        <!-- <a href="#!">
+                            <svg class="icon icon--menu">
+                                <use href="./img/svgsprite/sprite.symbol.svg#menu"></use>
+                            </svg>
+                        </a> -->
+
+                        <button class="mobile-nav-btn">
+                            <div class="nav-icon"></div>
+                        </button>
+                    </li>
+                    <li class="account__search">
+                        <a href="#!">
+                            <svg class="icon icon--search">
+                                <use href="./img/svgsprite/sprite.symbol.svg#search"></use>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#!">
+                            <svg class="icon icon--person">
+                                <use href="./img/svgsprite/sprite.symbol.svg#person"></use>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="header__account">
+                <ul class="account">
+                    <li class="account__favorite">
+                        <button class="account__favorite-btn" type="button" data-favorites-toggle>
+                            <svg class="icon icon--favorite">
+                                <use href="./img/svgsprite/sprite.symbol.svg#favorite"></use>
+                            </svg>
+                            <span class="account__favorite-count" data-favorites-count></span>
+                        </button>
+
+                        <div class="favorites" data-favorites-panel>
+                            <div class="favorites__inner">
+                                <div class="favorites__left">
+                                    <div class="favorites__list" data-favorites-list></div>
+                                    <p class="favorites__empty" data-favorites-empty>Вы еще ничего не добавили в избранное</p>
+                                    <div class="favorites__total-wrap" data-favorites-total-wrap style="display: none;">
+                                        <div class="favorites__total-label">Итого:</div>
+                                        <div class="favorites__total" data-favorites-total></div>
+                                    </div>
+                                </div>
+                                <div class="favorites__order">
+                                    <h3 class="favorites__order-title">Оформление заказа</h3>
+                                    <label class="favorites__field">
+                                        <span>Способ оплаты</span>
+                                        <select class="favorites__select" name="payment">
+                                            <option value="card">Банковская карта</option>
+                                            <option value="cash">Наличные</option>
+                                        </select>
+                                    </label>
+                                    <label class="favorites__field">
+                                        <span>Количество, шт</span>
+                                        <input class="favorites__input" type="number" name="count" min="1" value="1">
+                                    </label>
+                                    <label class="favorites__field">
+                                        <span>Город</span>
+                                        <input class="favorites__input" type="text" name="city" placeholder="Москва">
+                                    </label>
+                                    <label class="favorites__field">
+                                        <span>Улица и дом</span>
+                                        <input class="favorites__input" type="text" name="street" placeholder="ул. Пушкина, 1">
+                                    </label>
+                                    <button class="btn favorites__submit" type="button">Оформить заказ</button>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+
+            <div class="header__nav-btn">
+                <button class="mobile-nav-btn">
+                    <div class="nav-icon"></div>
+                </button>
+            </div>
+
+        </div>
+    </div>
+</header>
+@@include('mobile-nav.html')
